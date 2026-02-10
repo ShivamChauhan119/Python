@@ -1,0 +1,40 @@
+'''
+ROCK = 1
+PAPER = 0
+SCISSORS = 2
+
+'''
+import random
+computer = random.choice([1,2,0])
+
+youstr=input("ENTER YOUR CHOICE :  ")
+
+youdict = {"s": 2, "r": 1, "p": 0}
+
+you=youdict[youstr]
+
+reverse= {2:"scissors", 1:"rock",  0:"paper"}
+
+print(f"computer choose {reverse[computer]}\nyou choose {reverse[you]}")
+
+if (computer==you):
+  print("IT'S A DRAW")
+  
+elif(computer==1 and you==0):
+  print("YOU WIN!")
+
+elif(computer==0 and you==2):
+    print("YOU WIN!")
+
+elif(computer==2 and you==1):
+    print("YOU WIN!")
+
+elif(computer==0 and you==1):
+  print("YOU LOSE!")
+
+elif(computer==2 and you==0):
+  print("YOU LOSE!")
+
+elif(computer==1 and you==2):
+  print("YOU LOSE!")
+

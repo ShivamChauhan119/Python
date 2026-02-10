@@ -1,0 +1,24 @@
+import random
+computer_rand= random.randint(1,100)
+is_running=True
+guesses = 0
+while is_running:
+    person = int(input('Enter your guessing no. between 1 to 100 >> '))
+    if person<1 or person>100:
+       print('please guess between 1 to 100')
+      #  person = int(input('Enter your guessing no. between 1 to 100 >> '))
+    elif person == computer_rand:
+        print('You guess right no.  ')
+        guesses+=1
+        if input('Do you want play again  (Y/N)').upper() == 'N':
+          break
+    elif person > computer_rand:
+        print('Too High..')
+        guesses+=1
+    else:
+        print('Too Low..')
+        guesses+=1
+
+
+
+print(f"you guess the right no. in {guesses} attempts")
