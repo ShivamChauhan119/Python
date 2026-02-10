@@ -1,0 +1,25 @@
+# 🧮 Blinkstore Profit Calculator
+
+def calculate_profit():
+    print("=== Blinkstore Profit Calculator ===")
+    base_price = float(input("Enter supplier base price (₹): "))
+    selling_price = float(input("Enter your selling price (₹): "))
+    commission_percent = float(input("Enter platform commission (%) [default 10]: ") or 10)
+
+    commission = (commission_percent / 100) * selling_price
+    profit = (selling_price - base_price) - commission
+
+    print("\n--- Result ---")
+    print(f"Supplier Base Price: ₹{base_price}")
+    print(f"Your Selling Price: ₹{selling_price}")
+    print(f"Platform Commission: ₹{commission:.2f}")
+
+    if profit > 0:
+        print(f"✅ Your Profit: ₹{profit:.2f}")
+    elif profit == 0:
+        print("⚠️ No Profit, No Loss.")
+    else:
+        print(f"❌ Loss: ₹{abs(profit):.2f}")
+
+# Run the calculator
+calculate_profit()
